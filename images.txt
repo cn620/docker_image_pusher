@@ -90,7 +90,7 @@ mysql:8.0.42
 #goharbor/prepare:v2.8.4
 #goharbor/prepare:v2.10.3
 #goharbor/prepare:v2.3.5
-#goharbor/prepare:v2.3.0
+##goharbor/prepare:v2.3.0
 
 #stepfun2025/vllm:step-audio-2-v20250909
 
